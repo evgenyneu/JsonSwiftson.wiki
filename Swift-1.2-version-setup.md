@@ -1,4 +1,4 @@
-JsonSwiftson is using Swift 2.0. Here is how to use the previous version that is compatible with Swift 1.2 projects.
+JsonSwiftson is using Swift 2.0. Here is how to setup the previous version that is compatible with Swift 1.2 projects.
 
 **Add the source file (iOS 7+)**
 
