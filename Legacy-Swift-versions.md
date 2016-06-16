@@ -6,7 +6,7 @@ Use the following setup instructions for the previous versions of the library if
 
 #### Add source (iOS 7+)
 
-Simply add [Sigma.swift](https://github.com/evgenyneu/JsonSwiftson/blob/2.0.3/JsonSwiftson/JsonSwiftson.swift) file to your project.
+Simply add [JsonSwiftson.swift](https://github.com/evgenyneu/JsonSwiftson/blob/2.0.3/JsonSwiftson/JsonSwiftson.swift) file to your project.
 
 #### Setup with Carthage (iOS 8+)
 
