@@ -23,6 +23,8 @@ If you are using CocoaPods add this text to your Podfile and run `pod install`.
 
 ## Swift 1.2
 
+*Library version / git tag:* 1.0.10
+
 #### Add the source file (iOS 7+)
 
 Simply add [JsonSwiftson.swift](https://github.com/evgenyneu/JsonSwiftson/blob/1.0.10/JsonSwiftson/JsonSwiftson.swift) file to your Xcode project.
